@@ -1,0 +1,16 @@
+services:
+  konnect:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      OLLAMA_BASE_URL: "http://host.docker.internal:11434"
+      CHROMA_PERSIST_DIR: "/app/data/chroma"
+    volumes:
+      - chroma_data:/app/data/chroma
+      - hf_cache:/root/.cache/huggingface
+      - ./data/sample_docs:/app/data/sample_docs:ro
+
+volumes:
+  chroma_data:
+  hf_cache:

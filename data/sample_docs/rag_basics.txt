@@ -1,0 +1,11 @@
+Retrieval-Augmented Generation, or RAG, combines document retrieval with a language model. Instead of relying only on information stored in the model, a RAG application searches a collection of documents for passages related to a user's question.
+
+A typical RAG workflow has several steps. First, documents are loaded and divided into smaller chunks. The application creates an embedding for each chunk and stores the embeddings in a vector database along with source information. When a user asks a question, the system retrieves relevant chunks, optionally reranks them, and gives the selected context to a language model.
+
+Vector search compares the meaning of a query with the meaning of stored chunks. Lexical search, such as BM25, finds exact or related words. Combining lexical and vector search can improve recall because technical questions often include both meaningful concepts and exact terms such as configuration names, error codes, or product labels.
+
+Reciprocal Rank Fusion combines ranked result lists. A document that appears near the top of both lists receives a stronger combined score. A cross-encoder reranker then evaluates each candidate passage together with the user's question and reorders candidates by relevance.
+
+A grounded answer should use the retrieved passages and provide source references. If the documents do not contain enough information, the application should say that it cannot find a supported answer rather than inventing one.
+
+Source: KONNECT sample knowledge document

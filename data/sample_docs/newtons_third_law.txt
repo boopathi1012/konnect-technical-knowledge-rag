@@ -1,0 +1,27 @@
+Newton's Third Law of Motion
+
+Newton's third law states that when one object exerts a force on a second object, the second object exerts a force of equal magnitude in the opposite direction on the first object.
+
+The force pair can be written as:
+
+Force of object A on object B = the opposite of the force of object B on object A
+
+Both forces act at the same time, but they act on different objects. Because they act on different objects, they do not cancel each other on a single object's force diagram.
+
+Example: Walking
+
+When a person walks, the foot pushes the ground backward. In response, the ground pushes the foot forward. This forward force from the ground helps the person move.
+
+Example: Rocket propulsion
+
+A rocket pushes exhaust gases backward. The exhaust gases push the rocket forward with an equal and opposite force. This force helps propel the rocket.
+
+Example: Swimming
+
+A swimmer pushes water backward with their hands and feet. The water pushes the swimmer forward.
+
+Common misconception
+
+A book resting on a table has gravity pulling the book downward and the table pushing the book upward. These two forces both act on the book, so they are not a Newton's third-law pair. The reaction to Earth's gravitational force on the book is the book's gravitational force on Earth. The reaction to the table's upward force on the book is the book's downward force on the table.
+
+Source: Newton's Third Law sample knowledge document

@@ -1,0 +1,14 @@
+[
+  {
+    "question": "How does Reciprocal Rank Fusion combine ranked results?",
+    "expected_chunk_id": "rag_basics-2"
+  },
+  {
+    "question": "What does lexical search such as BM25 find?",
+    "expected_chunk_id": "rag_basics-2"
+  },
+  {
+    "question": "What should the application do when documents do not contain enough information?",
+    "expected_chunk_id": "rag_basics-3"
+  }
+]
